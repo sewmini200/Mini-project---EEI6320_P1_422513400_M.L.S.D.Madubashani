@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.doc
+*.pdf
+make_diagram.py
